@@ -4,7 +4,5 @@
 
 // website : https://i-studio.jp/
 
-// contact : info@i-studio.jp
-
 /* +++++++++++++++++++++++++++++++++++ */
 
