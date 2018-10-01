@@ -1,4 +1,4 @@
-# /* +++++ Leo Loki - GitHub page. +++++ */
+# /* +++++ Leo Loki - GitHub. +++++ */
 
 // author :  Leo loki.
 
